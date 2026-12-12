@@ -1,0 +1,4 @@
+# Mise en service du téléchargement
+La page canonique est docs/index.html. Le bouton reste désactivé tant qu'aucun artefact n'est autorisé. Aucun appel à l'API GitHub, aucune sélection automatique d'une pré-release. Aucun script, compte, cookie ni analytics.
+Pour mettre en service : inscrire explicitement dans la page le lien HTTPS exact de l'asset approuvé de ce dépôt, sa version et son SHA-256 ; remplacer le bouton désactivé par un lien direct. Ne pas utiliser latest, une recherche par nom approximatif ou une archive Source code. Le paquet final attendu est un installateur EXE autonome ; ne pas annoncer sa disponibilité avant production. Les notices et sources tierces nécessaires restent accessibles séparément dans Releases.
+En cas de retrait, restaurer le bouton désactivé. La RC3 reste une pré-release de test accessible séparément, non recommandée. L'activation GitHub Pages et le rendu public ne sont pas attestés par ce fichier.

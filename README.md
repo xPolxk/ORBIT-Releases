@@ -8,7 +8,9 @@ ORBIT est une application Windows qui permet de consulter et de rechercher son h
 
 ## Télécharger ORBIT
 
-**[Accéder aux versions et téléchargements (Releases)](https://github.com/xPolxk/ORBIT-Releases/releases)**
+**Version finale : en préparation.**
+
+[Versions de test et documents (Releases)](https://github.com/xPolxk/ORBIT-Releases/releases)
 
 Le premier paquet autonome est en cours de qualification. Tant qu'aucune version n'apparaît dans les Releases, aucun installateur public n'est disponible.
 
