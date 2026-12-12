@@ -4,6 +4,8 @@
 
 ORBIT est une application Windows qui permet de consulter et de rechercher son historique d'activité local.
 
+> **RC3 — candidat de test, non recommandé pour une utilisation quotidienne.** Le premier essai réel a révélé des problèmes d'interface sur petit écran et une anomalie ODK. L'ODK inclus est un diagnostic runtime réduit, et non le kit développeur complet. La validation finale est suspendue ; aucun remplacement du paquet publié n'est effectué à ce stade.
+
 ## Télécharger ORBIT
 
 **[Accéder aux versions et téléchargements (Releases)](https://github.com/xPolxk/ORBIT-Releases/releases)**
