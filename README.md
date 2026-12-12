@@ -10,7 +10,7 @@ ORBIT est une application Windows qui permet de consulter et de rechercher son h
 
 Le premier paquet autonome est en cours de qualification. Tant qu'aucune version n'apparaît dans les Releases, aucun installateur public n'est disponible.
 
-Pour télécharger une version publiée, ouvrir sa section **Assets** et choisir l'archive ORBIT au format ZIP. Ne pas utiliser le bouton vert **Code > Download ZIP** ni les archives automatiques **Source code** : elles ne contiennent pas le logiciel.
+Pour télécharger RC3 après publication, ouvrir sa section **Assets** et choisir `ORBIT_5.0_NEXUS_RC3.zip`. Le téléchargement ne requiert pas de compte GitHub. `ORBIT_QT_6.12.1_SOURCES.zip` contient les sources des bibliothèques tierces et n'est pas nécessaire à l'installation. `SHA256_ORBIT_RC3.txt` fournit les empreintes des deux archives. Ne pas utiliser le bouton vert **Code > Download ZIP** ni les archives automatiques **Source code** : elles ne contiennent pas le logiciel.
 
 ## Installation d'une version publiée
 
@@ -27,4 +27,4 @@ L'utilisation doit respecter la vie privée des personnes concernées. Les utili
 
 ## Licence
 
-ORBIT est un logiciel propriétaire. Ce dépôt est destiné à la distribution, et non à la publication du code source. Les conditions de licence et notices des dépendances accompagneront les distributions autorisées.
+ORBIT est un logiciel propriétaire. Ce dépôt est destiné à la distribution, et non à la publication du code source. Les notices des dépendances sont dans `Docs/Licences tierces` du paquet et dans [Licences](Licences/README.md). Les droits accordés par les licences des bibliothèques tierces, dont la LGPL, restent intégralement applicables. Les composants Microsoft Visual C++ demeurent soumis à leurs [conditions de licence](https://visualstudio.microsoft.com/license-terms/) et ne sont pas licenciés sous LGPL. ORBIT n'est ni affilié à Microsoft ni approuvé par Microsoft. RC3 est non signée, destinée à la qualification Windows 11 x64 ; Windows 10 et les validations sur système vierge ne sont pas encore qualifiés.
