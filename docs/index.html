@@ -18,6 +18,13 @@
 <p class="status" id="status" role="status">5.0.1 NEXUS · Candidat autonome en préparation.</p>
 </main>
 <script>
+(()=>{
+ const url=new URL(window.location.href);
+ if(url.searchParams.get('utm_source')==='chatgpt.com'){
+  url.searchParams.delete('utm_source');
+  history.replaceState(history.state,'',url.pathname+url.search+url.hash);
+ }
+})();
 (async()=>{
  const button=document.getElementById('download'),status=document.getElementById('status');
  const candidates=[
